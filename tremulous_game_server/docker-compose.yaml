@@ -15,6 +15,9 @@ services:
         assets: ../tremulous_assets
     image: tremulous_game_server
     container_name: tremulous_game_server
+    # Bring the server back after a crash, a host reboot, or tremded's hang
+    # watchdog (sys_hangTimeout) exiting because a frame got stuck
+    restart: unless-stopped
     network_mode: "host"
     volumes:
       - /etc/letsencrypt:/etc/letsencrypt
