@@ -148,3 +148,5 @@ vite.config.ts.timestamp-*
 */redeploy_all.sh
 */redeploy.sh
 copy_bin.sh
+
+temp/*
